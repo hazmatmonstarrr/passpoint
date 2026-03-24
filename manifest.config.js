@@ -3,7 +3,7 @@ import pkg from './package.json'
 
 export default defineManifest({
   manifest_version: 3,
-  name: "PassPoint", // official brand name
+  name: "Passpoint", // official brand name
   version: pkg.version,
   icons: {
     48: 'public/logo.png',
@@ -17,6 +17,6 @@ export default defineManifest({
     default_icon: {
       48: 'public/logo.png',
     },
-    default_popup: 'src/popup/index.html', // popup page for UI and UX
+    default_popup: 'index.html', // popup page for UI and UX
   }
 })

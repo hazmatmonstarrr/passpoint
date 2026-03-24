@@ -15,8 +15,10 @@ export default defineConfig({
       port: 5173,
     },
     host: 'localhost', 
+    // --- NEW VIP PASS CODE ---
+    cors: true, 
+    origin: 'http://localhost:5173', 
   },
-
   legacy: {
     skipWebSocketTokenCheck: true
   }

@@ -1,45 +1,69 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* src/popup/App.css */
+
+.app-container {
+  width: 480px;
+  min-height: 100vh; 
+  display: flex;
+  flex-direction: column;
+  /* Keeping your preferred padding */
+  padding: 1rem 1.5rem 2rem 1.5rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
-}
-.logo.crx:hover {
-  filter: drop-shadow(0 0 2em #f2bae4aa);
+.theme-dark {
+  background: transparent;
+  color: #ffffff;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.panel {
+  /* ADDED: Glassmorphism effect for a high-tech scanner look */
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(8px); 
+  border: 1px solid rgba(147, 197, 253, 0.15);
+  border-radius: 16px; /* Slightly rounder for a modern feel */
+  padding: 20px; 
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  
+  /* Use THIS for spacing if you aren't using the "gap" in App.jsx */
+  margin-bottom: 24px; 
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.panel:last-of-type {
+  margin-bottom: 0;
 }
 
-.card {
-  padding: 2em;
+.input-box {
+  width: 100%;
+  border-radius: 10px;
+  padding: 12px 16px; 
+  outline: none;
+  font-size: 0.9rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  background: rgba(0,0,0,0.3);
+  border: 1px solid rgba(147, 197, 253, 0.2);
+  color: white;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
 }
 
-.read-the-docs {
-  color: #888;
+.input-box:focus {
+  border-color: #3B82F6;
+  background: rgba(0,0,0,0.5);
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+}
+
+.brand-title {
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* Custom styles for the TSA View component */
+.tsa-raw-text {
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 2px;
+  color: #94a3b8;
 }
